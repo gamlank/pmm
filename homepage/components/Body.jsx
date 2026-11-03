@@ -12,17 +12,13 @@ const Body = (props) => {
       {props.stateArray.map((v, i) => {
         return (
           <View>
-            <Text style={{ fontSize: 40 }}> {v.nama} </Text>
+            <Text style={{ fontSize: 20 }}> {v.nama} </Text>
           </View>
         )
       })
       }
       <Text>{props.nama}</Text>
-      <Button
-        title="Klik Disini"
-        onPress={() => { clicked() }}
-        color="#676767">
-      </Button>
+      
     </View>
   )
 }

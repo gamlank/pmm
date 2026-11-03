@@ -9,9 +9,9 @@ import {
 } from 'react-native';
 
 const DUMMY_ALBUMS = [
-  { id: '1', title: 'Midnight City', artist: 'Synth Wave', image: 'https://picsum.photos/200/200?random=1' },
-  { id: '2', title: 'Acoustic Chill', artist: 'Sore Hari', image: 'https://picsum.photos/200/200?random=2' },
-  { id: '3', title: 'Indie Vibes', artist: 'Kolektif Musik', image: 'https://picsum.photos/200/200?random=3' },
+  { id: '1', title: 'Stand By Me', artist: 'Oasis', image: 'https://picsum.photos/200/200?random=1' },
+  { id: '2', title: 'Champagne Supernova', artist: 'Oasis', image: 'https://picsum.photos/200/200?random=2' },
+  { id: '3', title: 'Pistol', artist: 'Cigarettes After Sex', image: 'https://picsum.photos/200/200?random=3' },
 ];
 
 export default function App() {
@@ -36,16 +36,16 @@ export default function App() {
         <Text style={styles.sectionTitle}>Kategori Genre</Text>
         <View style={styles.genreGrid}>
           <View style={[styles.genreCard, { backgroundColor: '#FF5733' }]}>
-            <Text style={styles.genreText}>Pop</Text>
+            <Text style={styles.genreText}>Brit-Pop</Text>
           </View>
           <View style={[styles.genreCard, { backgroundColor: '#33FF57' }]}>
             <Text style={styles.genreText}>Rock</Text>
           </View>
           <View style={[styles.genreCard, { backgroundColor: '#3357FF' }]}>
-            <Text style={styles.genreText}>Jazz</Text>
+            <Text style={styles.genreText}>Ambient</Text>
           </View>
           <View style={[styles.genreCard, { backgroundColor: '#F333FF' }]}>
-            <Text style={styles.genreText}>Lo-Fi</Text>
+            <Text style={styles.genreText}>Jazz</Text>
           </View>
         </View>
       </ScrollView>
