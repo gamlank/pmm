@@ -96,7 +96,7 @@ const styles = StyleSheet.create({
   progressBarFill: {
     height: 4,
     backgroundColor: '#1DB954',
-    width: '40%',
+    width: '80%',
     borderRadius: 2,
   },
   timeRow: {
